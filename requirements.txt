@@ -1,0 +1,12 @@
+bitsandbytes>=0.49.1
+docling>=2.72.0
+google-generativeai>=0.8.6
+pdf2image>=1.17.0
+pillow>=11.3.0
+psycopg>=3.3.2
+psycopg-binary>=3.3.2
+pydantic>=2.12.5
+pymupdf>=1.26.7
+qwen-vl-utils>=0.0.14
+streamlit>=1.54.0
+transformers>=4.57.6
